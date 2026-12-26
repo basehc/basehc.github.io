@@ -21,20 +21,20 @@
     {
       "titleZh": "基因组与微生物组",
       "titleEn": "Genomics & microbiomes",
-      "descriptionZh": "从测序数据中识别病毒序列，研究微生物群落与宿主的关系。",
-      "descriptionEn": "I study viral sequences in metagenomes and the relationships between microbes and their hosts."
+      "descriptionZh": "基因组与微生物组数据分析方法及生物信息学工具。",
+      "descriptionEn": "Bioinformatics methods for analyzing genomic and microbiome data."
     },
     {
       "titleZh": "复杂网络与药物发现",
       "titleEn": "Complex networks & drug discovery",
-      "descriptionZh": "用网络模型分析微生物、药物与疾病之间的关联。",
-      "descriptionEn": "I use network models to study links between microbes, drugs and diseases."
+      "descriptionZh": "复杂网络分析及其在生物信息学与药物发现中的应用。",
+      "descriptionEn": "Complex network analysis for bioinformatics and drug discovery."
     },
     {
       "titleZh": "医学数据挖掘",
       "titleEn": "Medical data mining",
-      "descriptionZh": "结合临床指标与多组学数据，研究人体对高原低氧的适应。",
-      "descriptionEn": "I combine clinical measurements with multi-omics data to study how people adapt to low oxygen at high altitude."
+      "descriptionZh": "医学大数据挖掘、分析与信息提取方法。",
+      "descriptionEn": "Methods for mining and analyzing large-scale medical data."
     }
   ],
   "talks": [
