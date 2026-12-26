@@ -38,6 +38,8 @@
     }
   ],
   "talks": [
+    {"date": "2026.12", "titleZh": "第八届全国生物医学数据挖掘与计算学术会议（BMDMC）", "titleEn": "8th National Conference on Biomedical Data Mining and Computing (BMDMC)", "contextZh": "基于异构图学习的微生物与药物关联挖掘及效应预测", "contextEn": "Mining microbe–drug associations and predicting effects using heterogeneous graph learning", "isPublic": true},
+    {"date": "2026.09", "titleZh": "iMeta大会2026：信息和宏组学时代的生命和医学", "titleEn": "iMeta Conference 2026: Life and Medicine in the Age of Information and Metaomics", "contextZh": "会议报告", "contextEn": "Conference presentation", "isPublic": true},
     {
       "date": "2024.01",
       "titleZh": "定量生物学中心年会",
