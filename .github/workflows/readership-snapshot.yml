@@ -1,0 +1,33 @@
+{
+    "name": "Readership snapshot",
+    "on": {
+        "schedule": [
+            {
+                "cron": "37 1 * * *"
+            }
+        ],
+        "workflow_dispatch": {}
+    },
+    "permissions": {
+        "contents": "write"
+    },
+    "concurrency": {
+        "group": "readership-snapshot",
+        "cancel-in-progress": false
+    },
+    "jobs": {
+        "snapshot": {
+            "runs-on": "ubuntu-latest",
+            "steps": [
+                {
+                    "uses": "actions/checkout@v4"
+                },
+                {
+                    "name": "Save validated public aggregate",
+                    "shell": "bash",
+                    "run": "set -euo pipefail\ngit ls-remote --heads origin refs/heads/readership-snapshot > \"$RUNNER_TEMP/ref\"\nif [ -s \"$RUNNER_TEMP/ref\" ]; then\n  git fetch origin refs/heads/readership-snapshot\n  git show FETCH_HEAD:latest.json > \"$RUNNER_TEMP/previous.json\"\nfi\nnode readership/snapshot.mjs \"$RUNNER_TEMP/latest.json\" \"$RUNNER_TEMP/previous.json\"\nif [ -s \"$RUNNER_TEMP/ref\" ]; then\n  git switch --detach FETCH_HEAD\n  git switch -c readership-snapshot\nelse\n  git switch --orphan readership-snapshot\nfi\ncp \"$RUNNER_TEMP/latest.json\" latest.json\ngit add latest.json\ngit config user.name 'github-actions[bot]'\ngit config user.email '41898282+github-actions[bot]@users.noreply.github.com'\nif ! git diff --cached --quiet; then\n  git commit -m 'Update readership snapshot'\n  git push origin HEAD:refs/heads/readership-snapshot\nfi"
+                }
+            ]
+        }
+    }
+}
