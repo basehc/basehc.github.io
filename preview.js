@@ -87,7 +87,7 @@ const chineseMessages = {
   scholar: '谷歌学术',
   advisor: '朱怀球教授',
   researchTitle: '研究方向',
-  researchIntro: '我做生物信息学研究，主要关注三个方向。',
+  researchIntro: '我主要在以下三个方向开展生物信息学研究。',
   medicalTitle: '医学数据挖掘',
   medicalDescription: '医学大数据挖掘、分析与信息提取方法。',
   genomicsTitle: '基因组与微生物组',
