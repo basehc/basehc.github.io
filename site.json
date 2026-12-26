@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "profile": {
+    "nameZh": "尹衡闯",
+    "nameEn": "Hengchuang Yin",
+    "positionZh": "助理研究员",
+    "positionEn": "Assistant Researcher",
+    "institutionZh": "中国科学院",
+    "institutionEn": "Chinese Academy of Sciences",
+    "locationZh": "中国",
+    "locationEn": "China",
+    "portrait": "avatar.png",
+    "scholarUrl": "https://scholar.google.com/citations?user=XQhk3vgAAAAJ&hl=en",
+    "githubUrl": "https://github.com/basehc",
+    "orcidUrl": "https://orcid.org/0000-0002-9561-7817",
+    "linkedinUrl": "https://www.linkedin.com/in/hengchuangyin",
+    "portraitPosition": "0",
+    "researchGateUrl": "https://www.researchgate.net/profile/Hengchuang-Yin-2"
+  },
+  "research": [
+    {
+      "titleZh": "基因组与微生物组",
+      "titleEn": "Genomics & microbiomes",
+      "descriptionZh": "从测序数据中识别病毒序列，研究微生物群落与宿主的关系。",
+      "descriptionEn": "I study viral sequences in metagenomes and the relationships between microbes and their hosts."
+    },
+    {
+      "titleZh": "复杂网络与药物发现",
+      "titleEn": "Complex networks & drug discovery",
+      "descriptionZh": "用网络模型分析微生物、药物与疾病之间的关联。",
+      "descriptionEn": "I use network models to study links between microbes, drugs and diseases."
+    },
+    {
+      "titleZh": "医学数据挖掘",
+      "titleEn": "Medical data mining",
+      "descriptionZh": "结合临床指标与多组学数据，研究人体对高原低氧的适应。",
+      "descriptionEn": "I combine clinical measurements with multi-omics data to study how people adapt to low oxygen at high altitude."
+    }
+  ],
+  "talks": [
+    {
+      "date": "2024.01",
+      "titleZh": "定量生物学中心年会",
+      "titleEn": "Annual Conference of the Center for Quantitative Biology",
+      "contextZh": "北京大学",
+      "contextEn": "Peking University",
+      "isPublic": true
+    },
+    {
+      "date": "2019.01",
+      "titleZh": "湖南省物理学年会",
+      "titleEn": "Hunan Provincial Physics Annual Conference",
+      "contextZh": "本科生学术报告",
+      "contextEn": "Undergraduate presentation",
+      "isPublic": true
+    }
+  ],
+  "education": [
+    {
+      "date": "2019.09 – 2024.12",
+      "institutionZh": "北京大学",
+      "institutionEn": "Peking University",
+      "degreeZh": "综合科学（物理学）博士",
+      "degreeEn": "Ph.D. in Integrated Sciences (Physics)",
+      "departmentZh": "定量生物学中心",
+      "departmentEn": "Center for Quantitative Biology",
+      "detailZh": "生物信息学 · 导师：",
+      "detailEn": "Bioinformatics · Advisor:",
+      "advisorZh": "朱怀球教授",
+      "advisorEn": "Prof. Huaiqiu Zhu",
+      "advisorUrl": "https://cqb.pku.edu.cn/cqben/info/1002/1747.htm"
+    },
+    {
+      "date": "2015.09 – 2019.06",
+      "institutionZh": "湘潭大学",
+      "institutionEn": "Xiangtan University",
+      "degreeZh": "物理学学士 · 韶峰班",
+      "degreeEn": "B.S. in Physics · Shaofeng Program",
+      "departmentZh": "物理与光电工程学院",
+      "departmentEn": "School of Physics and Optoelectronic Engineering",
+      "detailZh": "计算物理 · 课题组：",
+      "detailEn": "Computational Physics · Research group:",
+      "advisorZh": "钟建新教授",
+      "advisorEn": "Prof. Jianxin Zhong",
+      "advisorUrl": "https://scholar.google.com/citations?user=7XqsZO0AAAAJ&hl=en"
+    }
+  ],
+  "awards": [
+    {
+      "date": "2024",
+      "titleZh": "定量生物学研究生奖学金",
+      "titleEn": "Graduate Scholarship for Quantitative Biology",
+      "contextZh": "北京大学",
+      "contextEn": "Peking University",
+      "earlier": false
+    },
+    {
+      "date": "2024",
+      "titleZh": "定量生物学海报奖",
+      "titleEn": "Poster Award for Quantitative Biology",
+      "contextZh": "北京大学",
+      "contextEn": "Peking University",
+      "earlier": false
+    },
+    {
+      "date": "2022",
+      "titleZh": "博士研究生校长奖学金",
+      "titleEn": "Ph.D. President's Scholarship",
+      "contextZh": "北京大学",
+      "contextEn": "Peking University",
+      "earlier": false
+    },
+    {
+      "date": "2022",
+      "titleZh": "五四青年科学奖",
+      "titleEn": "May Fourth Youth Science Award",
+      "contextZh": "北京大学“挑战杯”",
+      "contextEn": "Peking University Challenge Cup",
+      "earlier": false
+    },
+    {
+      "date": "2019",
+      "titleZh": "湘潭市优秀毕业生",
+      "titleEn": "Outstanding Graduate of Xiangtan City",
+      "contextZh": "",
+      "contextEn": "",
+      "earlier": true
+    },
+    {
+      "date": "2017",
+      "titleZh": "韶峰基金基础科学奖学金",
+      "titleEn": "Shaofeng Foundation Scholarship for Foundational Sciences",
+      "contextZh": "",
+      "contextEn": "",
+      "earlier": true
+    },
+    {
+      "date": "2016",
+      "titleZh": "国家奖学金",
+      "titleEn": "National Scholarship",
+      "contextZh": "",
+      "contextEn": "",
+      "earlier": true
+    },
+    {
+      "date": "2015",
+      "titleZh": "物理竞赛奖",
+      "titleEn": "Physics Competition Award",
+      "contextZh": "湘潭大学",
+      "contextEn": "Xiangtan University",
+      "earlier": true
+    }
+  ],
+  "contact": {
+    "emailDisplay": "yinhengchuang AT gmail.com",
+    "wechatImage": "wechat.png",
+    "noteZh": "我与北京大学、哈佛大学、四川大学的研究团队保持密切合作，也与北京大学第三医院、中国人民解放军总医院、南方医科大学附属医院等医疗机构的团队合作。\n\n有想一起研究的问题，欢迎发邮件或加微信聊聊。初步的想法也可以。\n\n欢迎同学申请远程科研实习。来信时可以简单介绍你的研究兴趣和做过的项目。我可以根据实习表现，为我指导的同学写推荐信。",
+    "noteEn": "I work closely with groups at Peking University, Harvard University and Sichuan University. I also collaborate with teams at Peking University Third Hospital, the Chinese PLA General Hospital and hospitals affiliated with Southern Medical University.\n\nHave a research question you’d like to explore together? Email me or get in touch on WeChat, even if the idea is still taking shape.\n\nStudents interested in a remote research internship are welcome to email me about their interests and past projects. I can write letters of recommendation for students I supervise based on their work during the internship."
+  },
+  "headings": {
+    "pageTitleZh": "尹衡闯 | 生物信息学",
+    "pageTitleEn": "Hengchuang Yin | Bioinformatics",
+    "descriptionZh": "尹衡闯，中国科学院助理研究员，从事基因组、微生物组与药物发现相关的生物信息学研究。",
+    "descriptionEn": "Hengchuang Yin, Assistant Researcher at the Chinese Academy of Sciences. Research on genomes, microbiomes and drug discovery.",
+    "researchTitleZh": "研究方向",
+    "researchTitleEn": "Research interests",
+    "publicationsTitleZh": "代表论文",
+    "publicationsTitleEn": "Selected publications",
+    "talksTitleZh": "学术报告",
+    "talksTitleEn": "Invited talks",
+    "educationTitleZh": "教育经历",
+    "educationTitleEn": "Education",
+    "awardsTitleZh": "荣誉与奖励",
+    "awardsTitleEn": "Honors & awards",
+    "contactZh": "联系",
+    "contactEn": "Contact",
+    "earlierAwardsZh": "更早的奖励",
+    "earlierAwardsEn": "Earlier awards",
+    "researchNavZh": "研究方向",
+    "researchNavEn": "Research",
+    "publicationsNavZh": "论文",
+    "publicationsNavEn": "Publications",
+    "backgroundNavZh": "学术经历",
+    "backgroundNavEn": "Background",
+    "researchIntroZh": "我做生物信息学研究，主要关注三个方向。",
+    "researchIntroEn": "My work in bioinformatics spans three areas.",
+    "researchGatePublicationsZh": "在 ResearchGate 查看全部已接收及已发表论文",
+    "researchGatePublicationsEn": "All accepted and published papers on ResearchGate",
+    "deadlinesTitleZh": "投稿截止",
+    "deadlinesTitleEn": "Submission deadlines",
+    "deadlinesNavZh": "投稿截止",
+    "deadlinesNavEn": "Deadlines",
+    "contactNavZh": "联系",
+    "contactNavEn": "Contact",
+    "wechatHintZh": "用微信扫一扫，添加我为好友。",
+    "wechatHintEn": "Scan with WeChat to add me."
+  },
+  "layout": [
+    {
+      "section": "research"
+    },
+    {
+      "section": "contact"
+    },
+    {
+      "section": "publications"
+    },
+    {
+      "section": "talks"
+    },
+    {
+      "section": "deadlines"
+    }
+  ],
+  "deadlines": [
+    {
+      "name": "ACL",
+      "feed": "ACL",
+      "linkUrl": "https://2027.aclweb.org/calls/main/",
+      "abstract": "",
+      "date": "2027-01-04",
+      "zone": "AoE",
+      "labelZh": "ARR",
+      "labelEn": "ARR"
+    },
+    {
+      "name": "IJCAI",
+      "feed": "IJCAI",
+      "linkUrl": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+      "abstract": "2027-01-04",
+      "date": "2027-01-11",
+      "zone": "AoE",
+      "labelZh": "全文",
+      "labelEn": "Full paper"
+    },
+    {
+      "name": "ICML",
+      "feed": "ICML",
+      "linkUrl": "https://icml.cc/Conferences/2027/Dates",
+      "abstract": "2027-01-14",
+      "date": "2027-01-22",
+      "zone": "AoE",
+      "labelZh": "全文",
+      "labelEn": "Full paper"
+    },
+    {
+      "name": "KDD",
+      "feed": "SIGKDD",
+      "linkUrl": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+      "abstract": "",
+      "date": "",
+      "zone": "AoE",
+      "labelZh": "2027 年 2 月 · 待定",
+      "labelEn": "Feb 2027 · TBD"
+    },
+    {
+      "name": "EMNLP",
+      "feed": "EMNLP",
+      "linkUrl": "https://aclrollingreview.org/dates",
+      "abstract": "",
+      "date": "",
+      "zone": "AoE",
+      "labelZh": "待定",
+      "labelEn": "TBD"
+    },
+    {
+      "name": "NeurIPS",
+      "feed": "NeurIPS",
+      "linkUrl": "https://neurips.cc/Conferences/FutureMeetings",
+      "abstract": "",
+      "date": "",
+      "zone": "AoE",
+      "labelZh": "待定",
+      "labelEn": "TBD"
+    },
+    {
+      "name": "ICLR",
+      "feed": "ICLR",
+      "linkUrl": "https://iclr.cc/Conferences/2027/CallForPapers",
+      "abstract": "2026-09-18",
+      "date": "2026-09-25",
+      "zone": "AoE",
+      "labelZh": "全文",
+      "labelEn": "Full paper"
+    },
+    {
+      "name": "AAAI",
+      "feed": "AAAI",
+      "linkUrl": "https://aaai.org/conference/aaai/aaai-27/",
+      "abstract": "2026-07-21",
+      "date": "2026-07-28",
+      "zone": "AoE",
+      "labelZh": "全文",
+      "labelEn": "Full paper"
+    },
+    {
+      "name": "Nucleic Acids Research",
+      "feed": "",
+      "linkUrl": "https://academic.oup.com/nar/pages/Ms_Prep_Database",
+      "abstract": "",
+      "date": "08-15",
+      "zone": "",
+      "labelZh": "数据库新稿",
+      "labelEn": "New database"
+    },
+    {
+      "name": "Nucleic Acids Research",
+      "feed": "",
+      "linkUrl": "https://academic.oup.com/nar/pages/Ms_Prep_Database",
+      "abstract": "",
+      "date": "09-15",
+      "zone": "",
+      "labelZh": "数据库更新",
+      "labelEn": "Database update"
+    },
+    {
+      "name": "Nucleic Acids Research",
+      "feed": "",
+      "linkUrl": "https://academic.oup.com/nar/pages/Submission_Webserver",
+      "abstract": "",
+      "date": "",
+      "zone": "",
+      "labelZh": "Web Server · 获批后 2 个月",
+      "labelEn": "Web Server · 2 months after approval"
+    }
+  ]
+}
