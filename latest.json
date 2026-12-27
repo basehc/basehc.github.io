@@ -1,7 +1,13 @@
 {
   "version": 1,
   "start": "2026-12-27",
-  "asOf": "2026-12-26",
-  "recentStart": "2026-11-27",
-  "regions": []
+  "asOf": "2026-12-27",
+  "recentStart": "2026-11-28",
+  "regions": [
+    {
+      "country": "TW",
+      "total": 2,
+      "recent": 2
+    }
+  ]
 }
