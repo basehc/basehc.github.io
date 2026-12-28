@@ -1,9 +1,19 @@
 {
   "version": 1,
   "start": "2026-12-27",
-  "asOf": "2026-12-27",
-  "recentStart": "2026-11-28",
+  "asOf": "2026-12-28",
+  "recentStart": "2026-11-29",
   "regions": [
+    {
+      "country": "BR",
+      "total": 1,
+      "recent": 1
+    },
+    {
+      "country": "JP",
+      "total": 4,
+      "recent": 4
+    },
     {
       "country": "TW",
       "total": 2,
