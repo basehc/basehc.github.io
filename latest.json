@@ -1,11 +1,21 @@
 {
   "version": 1,
   "start": "2026-12-27",
-  "asOf": "2026-12-28",
-  "recentStart": "2026-11-29",
+  "asOf": "2026-12-29",
+  "recentStart": "2026-11-30",
   "regions": [
     {
+      "country": "AE",
+      "total": 1,
+      "recent": 1
+    },
+    {
       "country": "BR",
+      "total": 1,
+      "recent": 1
+    },
+    {
+      "country": "IQ",
       "total": 1,
       "recent": 1
     },
