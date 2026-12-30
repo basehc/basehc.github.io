@@ -31,6 +31,15 @@
     ['figures/jtm-1481-fig1-cc-by-nc-nd-4.0.webp', 'A'],
   ]);
   function figureCredit(item, lang) {
+    if (item.image === 'figures/ssra-mda-framework.webp') {
+      const credit = node('div', 'figure-credit');
+      const link = node('a', '', lang === 'zh' ? '框架图 · GitHub' : 'Framework · GitHub');
+      link.href = 'https://github.com/kelio-byte/SSRA-MDA#framework';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      credit.append(link);
+      return credit;
+    }
     const match = item.image.match(/-fig(\d+)-cc-(by(?:-nc-nd)?)-4\.0\.(?:png|jpg|webp)$/i);
     if (!match) return null;
     const [, number, license] = match;
