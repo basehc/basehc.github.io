@@ -27,13 +27,14 @@
   const icon = name => window.HomepageIcons.create(name);
   // Credit follows the asset, so replacing a figure cannot keep the old licence.
   const figurePanels = new Map([
+    ['figures/ssra-mda-framework.webp', 'A'],
     ['figures/elife-112072-fig1-cc-by-4.0.jpg', 'A–B'],
     ['figures/jtm-1481-fig1-cc-by-nc-nd-4.0.webp', 'A'],
   ]);
   function figureCredit(item, lang) {
     if (item.image === 'figures/ssra-mda-framework.webp') {
       const credit = node('div', 'figure-credit');
-      const link = node('a', '', lang === 'zh' ? '框架图 · GitHub' : 'Framework · GitHub');
+      const link = node('a', '', lang === 'zh' ? '图 A · GitHub' : 'Panel A · GitHub');
       link.href = 'https://github.com/kelio-byte/SSRA-MDA#framework';
       link.target = '_blank';
       link.rel = 'noopener noreferrer';

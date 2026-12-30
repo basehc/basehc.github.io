@@ -136,7 +136,7 @@ main > .section:first-of-type { margin-top: 0; }
 .publication-image-wrap > a.figure-detail { overflow: hidden; aspect-ratio: 1280 / 604; }
 .publication-image-wrap > a.figure-detail .publication-image { max-height: none; }
 .figure-detail[data-panels="A–B"] .publication-image { margin-top: 2%; clip-path: inset(0 0 51%); }
-.figure-detail[data-panels="A"] .publication-image { width: 125%; }
+.figure-detail .publication-image[src$="jtm-1481-fig1-cc-by-nc-nd-4.0.webp"] { width: 125%; }
 .figure-credit { position: absolute; right: 8px; top: 8px; font-size: 10px; line-height: 22px; color: var(--muted); }
 .figure-credit a { color: inherit; }
 .figure-credit a:hover { color: var(--accent); }
