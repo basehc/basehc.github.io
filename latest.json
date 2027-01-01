@@ -1,8 +1,8 @@
 {
   "version": 1,
   "start": "2026-12-27",
-  "asOf": "2026-12-31",
-  "recentStart": "2026-12-02",
+  "asOf": "2027-01-01",
+  "recentStart": "2026-12-03",
   "regions": [
     {
       "country": "AE",
@@ -16,8 +16,8 @@
     },
     {
       "country": "BR",
-      "total": 1,
-      "recent": 1
+      "total": 2,
+      "recent": 2
     },
     {
       "country": "IQ",
@@ -31,8 +31,8 @@
     },
     {
       "country": "SG",
-      "total": 1,
-      "recent": 1
+      "total": 2,
+      "recent": 2
     },
     {
       "country": "TW",
